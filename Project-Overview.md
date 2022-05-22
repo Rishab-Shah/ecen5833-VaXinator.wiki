@@ -51,8 +51,8 @@ can operate over a duration of 24 hours without battery.
 3. Worked on GPS sensor
 
 ## Report Link:
-[Altium custom hardware](https://www.sparkfun.com/products/12756)
+[Altium custom hardware](https://github.com/Rishab-Shah/ecen5833-VaXinator/blob/main/Reports/Team4_Nexus_VaXinator_Schematic_05_04_2022.pdf)
 
-[Project Report](https://www.sparkfun.com/products/12756)
+[Project Report](https://github.com/Rishab-Shah/ecen5833-VaXinator/blob/main/Reports/VaXinator_ProjectReport.pdf)
 
 
